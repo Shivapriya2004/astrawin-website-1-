@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-inter antialiased transition-colors duration-300; }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { @apply bg-gray-100 dark:bg-dark-bg; }
+  ::-webkit-scrollbar-thumb { @apply bg-accent-blue rounded-full; }
+}
